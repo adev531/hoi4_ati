@@ -123,6 +123,14 @@ ideologies = {
     fascism = {
         types = {
             fascism_ideology = { }
+
+
+            
+
+
+
+
+            dogmatic_zionism = { }
         }
 
         color = { 128 82 54 }
@@ -132,7 +140,7 @@ ideologies = {
 
     national_socialism = {
         types = {
-            neo_paganist_nazism = { }
+            neo_pagan_nazism = { }
         }
 
         color = { 75 48 38 }
