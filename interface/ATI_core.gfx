@@ -18,3 +18,65 @@ spriteTypes = {
         textureFile = "gfx/interface/document_bg.dds"
     }
 }
+
+bitmapfonts = {
+    bitmapfont = {
+        name = ati_16
+        path = "gfx/fonts/ati_16"
+        color = 0xffffffff
+    }
+    
+    bitmapfont = {
+        name = ati_16b
+        path = "gfx/fonts/ati_16b"
+        color = 0xffffffff
+    }
+
+    bitmapfont = {
+        name = ati_18
+        path = "gfx/fonts/ati_18"
+        color = 0xffffffff
+    }
+
+	bitmapfont = {
+        name = ati_18b
+        path = "gfx/fonts/ati_18b"
+        color = 0xffffffff
+    }
+
+    bitmapfont = {
+        name = ati_24
+        path = "gfx/fonts/ati_24"
+        color = 0xffffffff
+    }
+
+    bitmapfont = {
+        name = ati_24b
+        path = "gfx/fonts/ati_24b"
+        color = 0xffffffff
+    }
+
+    bitmapfont = {
+        name = ati_30
+        path = "gfx/fonts/ati_30"
+        color = 0xffffffff
+    }
+
+    bitmapfont = {
+        name = ati_30b
+        path = "gfx/fonts/ati_30b"
+        color = 0xffffffff
+    }
+
+    bitmapfont = {
+        name = ati_36
+        path = "gfx/fonts/ati_36"
+        color = 0xffffffff
+    }
+
+    bitmapfont = {
+        name = ati_36b
+        path = "gfx/fonts/ati_36b"
+        color = 0xffffffff
+    }
+}
