@@ -14,7 +14,7 @@ set_politics = {
 }
     
 set_popularities = {
-    libertarian_socialism = 6
+    socialism = 6
     social_democracy = 42
     progressivism = 8
     liberalism = 7

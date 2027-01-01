@@ -15,5 +15,5 @@ set_politics = {
     
 set_popularities = {
     communism = 88
-    libertarian_socialism = 12
+    socialism = 12
 }
