@@ -1,7 +1,13 @@
 ideologies = {
     anarchism = {
         types = {
-            anarchist_communism = { }
+            anarcho_communism = { }
+            anarcho_sandicalism = { }
+            anarcho_capitalism = { }
+            anarcho_conservatism = { }
+            christian_anarchism = { }
+            anarchy = { }
+            stateless_society = { }
         }
 
         color = { 55 58 62 }
@@ -12,6 +18,17 @@ ideologies = {
     communism = {
         types = {
             revolutionary_communism = { }
+            orthodox_juche = { }
+            new_juche = { }
+            juche_faction = { }
+            stalinism = { }
+            trotskyism = { }
+            maoism = { }
+            brezhnevism = { }
+            leninism = { }
+            deng_xiaoping_theory = { }
+            de_leonism = { }
+            american_communism = { }
         }
 
         color = { 150 15 29 }
@@ -19,9 +36,15 @@ ideologies = {
         ai_communist = yes
     }
 
-    libertarian_socialism = {
+    socialism = {
         types = {
             millennial_socialism = { }
+            nasserism = { }
+            gaddafism = { }
+            saddamism = { }
+            assadism = { }
+            narodists = { }
+            luxemburgism = { }
         }
 
         color = { 215 55 56 }
@@ -32,6 +55,11 @@ ideologies = {
     social_democracy = {
         types = {
             social_democracy_ideology = { }
+            green_politics = { }
+            left_populism = { }
+            technocracy = { }
+            sovereign_democracy = { }
+            european_socialism = { }
         }
 
         color = { 228 119 167 }
@@ -43,8 +71,8 @@ ideologies = {
         types = {
             neo_zionism = { }
             centrism = { }
-
-
+            centrist_pluralism = { }
+            green_liberalism = { }
             progressivism_ideology = { }
             kdjism = { }
             left_liberalism = { }
@@ -58,8 +86,12 @@ ideologies = {
     liberalism = {
         types = {
             classical_liberalism = { }
-
+            national_liberalism = { }
             civil_libertarianism = { }
+            right_libertarianism = { }
+            bleeding_heart_libertarianism = { }
+            nemtsovism = { }
+            new_liberalism = { }
         }
 
         color = { 233 201 76 }
@@ -70,6 +102,8 @@ ideologies = {
     liberal_conservatism = {
         types = {
             democratic_populism = { }
+            liberal_populism = { }
+            constitutional_conservatism = { }
         }
 
         color = { 80 128 191 }
@@ -81,6 +115,8 @@ ideologies = {
         types = {
             moderate_putinism = { }
             tranditionalist_conservatism = { }
+            conservative_socialism = { }
+            national_conservatism = { }
         }
 
         color = { 36 89 173 }
@@ -91,6 +127,9 @@ ideologies = {
     authoritarian_conservatism = {
         types = {
             putinism = { }
+            corporatocracy = {}
+            elitism = { }
+            erdoganism = { }
         }
 
         color = { 36 54 94 }
@@ -101,8 +140,13 @@ ideologies = {
     despotism = {
         types = {
             theocracy = { }
-
+            ruhollah_khomeini_theory = { }
             military_government = { }
+            criminal_country = { }
+            religious_ignorance = { }
+            despotic_hedonism = { }
+            despotic_monarchy = { }
+            emergency_government = { }
         }
 
         color = { 134 136 138 }
@@ -113,6 +157,12 @@ ideologies = {
     pseudo_fascism = {
         types = {
             salazarism = { }
+            ilminism = { }
+            restorationism = { }
+            patriotic_populism = { }
+            new_right = { }
+            pjhism = { }
+            cdhism = { }
         }
 
         color = { 187 148 109 }
@@ -123,14 +173,15 @@ ideologies = {
     fascism = {
         types = {
             fascism_ideology = { }
-
-
-            
-
-
-
-
+            mussoliniism = { }
+            dogmatic_fascism = { }
+            zhirinovskyism = { }
+            rexism = { }
+            eco_fascism = { }
+            francoism = { }
+            patriotic_trumpism = { }
             dogmatic_zionism = { }
+            authoritarianism = { }
         }
 
         color = { 128 82 54 }
@@ -141,6 +192,11 @@ ideologies = {
     national_socialism = {
         types = {
             neo_pagan_nazism = { }
+            strasserism = { }
+            rockwellism = { }
+            hitlerism = { }
+            neo_nazism = { }
+            violent_accelerationism = { }
         }
 
         color = { 75 48 38 }
@@ -148,43 +204,63 @@ ideologies = {
         ai_fascist = yes
     }
 
+    religious_extremism = {
+        types = {
+            kiwi_fascism = { }
+            islam_extremism = { }
+        }
+        
+        color = { 46 0 0 }
+
+        ai_fascist = yes
+    }
+
     third_position = {
         types = {
             national_bolshevism = { }
+            fourth_political_theory = { }
+            falangism = { }
+            civil_trade_unionism = { }
+            nazi_maoism = { }
+            left_fascism = { }
+            ross_perot_communism = { }
         }
 
-        color = { 75 112 122 }
+        color = { 147 59 49 } #mixed colors
 
         ai_fascist = yes
     }
 
     transcendentalism = {
         types = {
+            mystic_fascism = { }
+        }
+
+        color = { 75 57 73 }
+
+        ai_fascist = yes
+    }
+
+    extreme_transcendentalism = {
+        types = {
+            transcendental_transhumanism = { }
+        }
+
+        color = { 148 57 83 }
+
+        ai_fascist = yes
+    }
+
+    unclassifiable = {
+        types = {
             eschatological_fanaticism = { }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
             wilderness = {
                 can_be_randomly_selected = no
             }
         }
 
-        color = { 75 57 73 }
+        color = { 24 19 16 }
 
         ai_fascist = yes
     }
