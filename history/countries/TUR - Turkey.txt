@@ -16,7 +16,7 @@ set_politics = {
 set_popularities = {
     anarchism = 6
     communism = 6
-    libertarian_socialism = 6
+    socialism = 6
     social_democracy = 6
     progressivism = 16
     liberalism = 6
@@ -28,7 +28,9 @@ set_popularities = {
     fascism = 6
     national_socialism = 6
     third_position = 6
-    transcendentalism = 6
+    transcendentalism = 3
+    extreme_transcendentalism = 2
+    unclassifiable = 1
 }
 
 create_faction_from_template = faction_template_unes

@@ -18,7 +18,7 @@ set_politics = {
 set_popularities = {
     anarchism = 6
     communism = 6
-    libertarian_socialism = 6
+    socialism = 6
     social_democracy = 6
     progressivism = 16
     liberalism = 6
@@ -30,10 +30,22 @@ set_popularities = {
     fascism = 6
     national_socialism = 6
     third_position = 6
-    transcendentalism = 6
+    transcendentalism = 3
+    extreme_transcendentalism = 2
+    unclassifiable = 1
+}
+
+add_ideas = {
+    ZCC_chaos_1
+    ZCC_failed_leadership
 }
 
 recruit_character = ZCC_polishhussar
 recruit_character = ZCC_adev531
 recruit_character = ZCC_yisayangban
 recruit_character = ZCC_merkava
+recruit_character = ZCC_miles
+recruit_character = ZCC_hoinsengchang
+recruit_character = ZCC_blue
+recruit_character = ZCC_normal_guy01
+recruit_character = ZCC_the_urgent_countermeasure_conference
