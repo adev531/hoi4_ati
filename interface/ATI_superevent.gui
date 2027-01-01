@@ -35,7 +35,7 @@ guiTypes = {
 			name = quote
 			position = { x = -150 y = -215 }
 			Orientation = CENTER_DOWN
-			font = hoi_18mbs
+			font = ati_18b
 			borderSize = {x = 0 y = 0}
 			text = SUPEREVENT_QUOTE
 			maxWidth = 300
@@ -48,7 +48,7 @@ guiTypes = {
 			position = { x = -178 y = -48 }
 			quadTextureSprite = GFX_superevent_btn
 			buttonText = SUPEREVENT_OPTION
-			buttonFont = hoi_16mbs
+			buttonFont = ati_16b
 			Orientation = CENTER_DOWN
 			clicksound = click_close
 			oversound = ui_menu_over

@@ -9,6 +9,24 @@ The official repository of the Hearts of Iron IV mod "After The Impact".
 ## Want to support development?
 
 There's a few ways to support us:
-- [Localizing](https://crowdin.com/project/hoi4_ati)
-- [Reporting Bugs](https://github.com/ADev531/hoi4_ati/issues)
-- To support us with **coding** or **GFX design**, please DM **@adev531** at Discord. (yep, it's me)
+- [Localization](https://crowdin.com/project/hoi4_ati)
+- [Report Bugs or Request Features](https://github.com/ADev531/hoi4_ati/issues)
+- To support us with **coding** or **GFX design**, [please join the discord server.](https://discord.gg/FhxsYBcXn)
+
+## Copyright Notices
+
+The fonts:
+
+- ati_16/16b
+- ati_18/18b
+- ati_24/24b
+- ati_30/30b
+- ati_36/36b
+
+of English and Korean localization has been converted to bitmap from "UnDinaru" font.
+
+also, the font:
+
+- ati_mapfont
+
+of English and Korean localization has been converted to bitmap from "UnDotum" font.

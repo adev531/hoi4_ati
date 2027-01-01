@@ -1,11 +1,31 @@
 spriteTypes = {
     spriteType = {
         name = GFX_idea_ZCC_adev531
-        textureFile = "gfx/interface/ideas/ZCC_adev531.png"
+        textureFile = "gfx/interface/ideas/idea_ZCC_adev531.dds"
     }
 
     spriteType = {
         name = GFX_idea_ZCC_miles
-        textureFile = "gfx/interface/ideas/ZCC_miles.png"
+        textureFile = "gfx/interface/ideas/idea_ZCC_miles.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_ZCC_hoinsengchang
+        textureFile = "gfx/interface/ideas/idea_ZCC_hoinsengchang.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_ZCC_merkava
+        textureFile = "gfx/interface/ideas/idea_ZCC_merkava.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_ZCC_normal_guy01
+        textureFile = "gfx/interface/ideas/idea_ZCC_normal_guy01.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_ZCC_blue
+        textureFile = "gfx/interface/ideas/idea_ZCC_blue.dds"
     }
 }

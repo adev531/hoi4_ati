@@ -1,8 +1,33 @@
 spriteTypes = {
     # ZCC
     spriteType = {
+        name = GFX_portrait_ZCC_adev531
+        textureFile = "gfx/leaders/ZCC/portrait_ZCC_adev531.dds"
+    }
+
+    spriteType = {
+        name = GFX_portrait_ZCC_polishhussar
+        textureFile = "gfx/leaders/ZCC/portrait_ZCC_polishhussar.dds"
+    }
+
+    spriteType = {
+        name = GFX_portrait_ZCC_polishhussar_2
+        textureFile = "gfx/leaders/ZCC/portrait_ZCC_polishhussar_2.dds"
+    }
+    
+    spriteType = {
         name = GFX_portrait_ZCC_furishhussar
-        textureFile = "gfx/leaders/ZCC/Furishhussar.png"
+        textureFile = "gfx/leaders/ZCC/portrait_ZCC_furishhussar.dds"
+    }
+
+    spriteType = {
+        name = GFX_portrait_ZCC_merkava
+        textureFile = "gfx/leaders/ZCC/portrait_ZCC_merkava.dds"
+    }
+
+    spriteType = {
+        name = GFX_portrait_ZCC_miles
+        textureFile = "gfx/leaders/ZCC/portrait_ZCC_miles.dds"
     }
 
     # RUS
@@ -15,5 +40,11 @@ spriteTypes = {
     spriteType = {
         name = GFX_portrait_SGV_norman_schwarzkopf
         textureFile = "gfx/leaders/SGV/portrait_SGV_norman_schwarzkopf.dds"
+    }
+
+    # YLS
+    spriteType = {
+        name = GFX_portrait_YLS_nothing
+        textureFile = "gfx/leaders/YLS/portrait_YLS_nothing.dds"
     }
 }
